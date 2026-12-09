@@ -1,0 +1,9 @@
+{
+	"appId": "com.jx.journalpro",
+	"appName": "JX Journal Pro",
+	"webDir": "www",
+	"backgroundColor": "#021827",
+	"android": {
+		"allowMixedContent": false
+	}
+}

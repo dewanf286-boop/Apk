@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">JX Journal Pro</string>
+    <string name="title_activity_main">JX Journal Pro</string>
+    <string name="package_name">com.jx.journalpro</string>
+    <string name="custom_url_scheme">com.jx.journalpro</string>
+</resources>
